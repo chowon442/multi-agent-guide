@@ -1,0 +1,77 @@
+# 환경 설정 파일
+.env
+.env.local
+.env.*.local
+
+# Python 관련
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 가상 환경
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE 및 에디터
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.venv
+
+# 테스트 및 커버리지
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# 로깅 및 데이터베이스
+*.log
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# 임시 파일
+*.tmp
+*.temp
+.cache/
+
+# OS 관련
+Thumbs.db
+.DS_Store
+
+# 프로젝트별 임시 파일
+.streamlit/
